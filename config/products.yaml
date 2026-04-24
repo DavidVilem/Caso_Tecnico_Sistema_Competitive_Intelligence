@@ -1,0 +1,78 @@
+# =============================================================
+# Catálogo estandarizado de productos para comparación cruzada.
+# Estos productos se buscan IDÉNTICOS en las 3 plataformas;
+# son "benchmarks" para medir posicionamiento de precio.
+# =============================================================
+
+products:
+  # --- Fast food: alta estandarización entre plataformas ---
+  - id: BIGMAC
+    category: fast_food
+    brand: McDonalds
+    name: Big Mac
+    description: "Hamburguesa Big Mac (pieza individual)"
+    search_terms:
+      - "Big Mac"
+      - "McDonald's Big Mac"
+    expected_price_mxn_range: [85, 115]   # rango sanity-check
+
+  - id: MCCOMBO_MED
+    category: fast_food
+    brand: McDonalds
+    name: Combo Big Mac mediano
+    description: "Big Mac + papas medianas + refresco mediano"
+    search_terms:
+      - "Combo Big Mac Mediano"
+      - "McCombo Big Mac"
+    expected_price_mxn_range: [155, 195]
+
+  - id: BK_WHOPPER
+    category: fast_food
+    brand: Burger King
+    name: Whopper
+    description: "Hamburguesa Whopper individual"
+    search_terms:
+      - "Whopper"
+      - "Burger King Whopper"
+    expected_price_mxn_range: [89, 119]
+
+  - id: MCNUGGETS10
+    category: fast_food
+    brand: McDonalds
+    name: McNuggets 10 piezas
+    description: "Caja de 10 McNuggets"
+    search_terms:
+      - "McNuggets 10"
+      - "10 pc McNuggets"
+    expected_price_mxn_range: [99, 139]
+
+  # --- Retail / conveniencia: para medir tiendas como OXXO, 7-Eleven ---
+  - id: COCA500
+    category: retail
+    brand: Coca-Cola
+    name: Coca-Cola 500ml
+    description: "Coca-Cola botella 500ml"
+    search_terms:
+      - "Coca Cola 500"
+      - "Coca-Cola 500 ml"
+    expected_price_mxn_range: [18, 28]
+
+  - id: AGUA_1L
+    category: retail
+    brand: Ciel
+    name: Agua Ciel 1L
+    description: "Agua embotellada Ciel 1 litro"
+    search_terms:
+      - "Agua Ciel 1L"
+      - "Ciel 1 litro"
+    expected_price_mxn_range: [14, 22]
+
+  - id: PAMPERS_PQ
+    category: retail
+    brand: Pampers
+    name: Pampers Cruisers 360 etapa 4 paquete chico
+    description: "Paquete chico ~24 pañales"
+    search_terms:
+      - "Pampers Cruisers 4"
+      - "Pampers 360 etapa 4"
+    expected_price_mxn_range: [230, 320]

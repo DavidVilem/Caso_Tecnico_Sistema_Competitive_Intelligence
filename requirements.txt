@@ -1,0 +1,37 @@
+# Core
+pydantic>=2.5.0
+python-dotenv>=1.0.0
+PyYAML>=6.0.1
+
+# Scraping
+playwright>=1.40.0
+httpx>=0.25.0
+beautifulsoup4>=4.12.0
+tenacity>=8.2.3
+fake-useragent>=1.4.0
+
+# Data & analysis
+pandas>=2.1.0
+numpy>=1.26.0
+scipy>=1.11.0
+
+# Storage
+# (sqlite3 is stdlib)
+
+# Viz & dashboard
+plotly>=5.18.0
+streamlit>=1.30.0
+
+# Reporting
+jinja2>=3.1.2
+
+# CLI
+typer>=0.9.0
+rich>=13.7.0
+
+# Observability
+structlog>=24.1.0
+
+# Tests
+pytest>=7.4.0
+pytest-asyncio>=0.23.0

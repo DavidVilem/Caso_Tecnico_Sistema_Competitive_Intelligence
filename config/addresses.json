@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "city": "Ciudad de México",
+    "country": "MX",
+    "total_addresses": 25,
+    "sampling_strategy": "stratified",
+    "strata": {
+      "premium_central": "Zonas de alto poder adquisitivo, densidad de restaurantes alta (Polanco, Roma, Condesa, Juárez)",
+      "middle_central": "Zonas residenciales consolidadas con buena cobertura (Nápoles, Del Valle, Coyoacán, Narvarte)",
+      "business_districts": "Corredores corporativos (Santa Fe, Reforma, Insurgentes)",
+      "working_class": "Alta densidad poblacional, sensibilidad a precio alta (Iztapalapa, GAM, Azcapotzalco)",
+      "periphery_growth": "Zonas de expansión potencial con cobertura irregular (Tláhuac, Milpa Alta, Xochimilco)"
+    },
+    "justification": "Se eligen 5 direcciones por cada uno de los 5 estratos socioeconómicos para garantizar inferencia estadística válida sobre diferencias competitivas por tipo de zona. Dentro de cada estrato se eligen puntos en diferentes alcaldías para controlar efecto geográfico."
+  },
+  "addresses": [
+    {"id": "A01", "stratum": "premium_central", "alcaldia": "Miguel Hidalgo", "colonia": "Polanco IV Sección", "street": "Av. Presidente Masaryk 201", "lat": 19.4320, "lng": -99.1950, "reference": "Cerca de Antara"},
+    {"id": "A02", "stratum": "premium_central", "alcaldia": "Cuauhtémoc", "colonia": "Roma Norte", "street": "Av. Álvaro Obregón 185", "lat": 19.4190, "lng": -99.1640, "reference": "Zona gastronómica consolidada"},
+    {"id": "A03", "stratum": "premium_central", "alcaldia": "Cuauhtémoc", "colonia": "Condesa", "street": "Av. Tamaulipas 66", "lat": 19.4125, "lng": -99.1720, "reference": "Parque México"},
+    {"id": "A04", "stratum": "premium_central", "alcaldia": "Cuauhtémoc", "colonia": "Juárez", "street": "Calle Hamburgo 124", "lat": 19.4245, "lng": -99.1648, "reference": "Zona Rosa"},
+    {"id": "A05", "stratum": "premium_central", "alcaldia": "Miguel Hidalgo", "colonia": "Lomas de Chapultepec", "street": "Av. Reforma 2620", "lat": 19.4275, "lng": -99.2110, "reference": "Residencial alto"},
+
+    {"id": "A06", "stratum": "middle_central", "alcaldia": "Benito Juárez", "colonia": "Nápoles", "street": "Av. Insurgentes Sur 619", "lat": 19.3955, "lng": -99.1705, "reference": "WTC"},
+    {"id": "A07", "stratum": "middle_central", "alcaldia": "Benito Juárez", "colonia": "Del Valle Centro", "street": "Av. Universidad 100", "lat": 19.3810, "lng": -99.1710, "reference": "Parque Hundido"},
+    {"id": "A08", "stratum": "middle_central", "alcaldia": "Coyoacán", "colonia": "Del Carmen", "street": "Calle Francisco Sosa 202", "lat": 19.3470, "lng": -99.1620, "reference": "Centro histórico Coyoacán"},
+    {"id": "A09", "stratum": "middle_central", "alcaldia": "Benito Juárez", "colonia": "Narvarte Poniente", "street": "Av. Cuauhtémoc 1036", "lat": 19.3860, "lng": -99.1575, "reference": "Eje 7 Sur"},
+    {"id": "A10", "stratum": "middle_central", "alcaldia": "Tlalpan", "colonia": "San Pedro Apóstol", "street": "Calzada de Tlalpan 4620", "lat": 19.2940, "lng": -99.1580, "reference": "Centro de Tlalpan"},
+
+    {"id": "A11", "stratum": "business_districts", "alcaldia": "Álvaro Obregón", "colonia": "Santa Fe", "street": "Av. Vasco de Quiroga 3800", "lat": 19.3625, "lng": -99.2720, "reference": "Centro Comercial Santa Fe"},
+    {"id": "A12", "stratum": "business_districts", "alcaldia": "Cuauhtémoc", "colonia": "Cuauhtémoc", "street": "Av. Reforma 222", "lat": 19.4305, "lng": -99.1610, "reference": "Torre Reforma"},
+    {"id": "A13", "stratum": "business_districts", "alcaldia": "Benito Juárez", "colonia": "Crédito Constructor", "street": "Av. Insurgentes Sur 1602", "lat": 19.3700, "lng": -99.1780, "reference": "World Trade Center Sur"},
+    {"id": "A14", "stratum": "business_districts", "alcaldia": "Miguel Hidalgo", "colonia": "Anzures", "street": "Calz. Gral. Mariano Escobedo 476", "lat": 19.4260, "lng": -99.1750, "reference": "Polanco corporativo"},
+    {"id": "A15", "stratum": "business_districts", "alcaldia": "Álvaro Obregón", "colonia": "Florida", "street": "Av. Insurgentes Sur 1605", "lat": 19.3730, "lng": -99.1815, "reference": "San Ángel corporativo"},
+
+    {"id": "A16", "stratum": "working_class", "alcaldia": "Iztapalapa", "colonia": "Santa Cruz Meyehualco", "street": "Av. Ermita Iztapalapa 3000", "lat": 19.3510, "lng": -99.0410, "reference": "Oriente denso"},
+    {"id": "A17", "stratum": "working_class", "alcaldia": "Gustavo A. Madero", "colonia": "Lindavista", "street": "Av. Montevideo 400", "lat": 19.4925, "lng": -99.1295, "reference": "GAM central"},
+    {"id": "A18", "stratum": "working_class", "alcaldia": "Azcapotzalco", "colonia": "Clavería", "street": "Av. Azcapotzalco 365", "lat": 19.4810, "lng": -99.1830, "reference": "Norte consolidado"},
+    {"id": "A19", "stratum": "working_class", "alcaldia": "Iztacalco", "colonia": "Agrícola Oriental", "street": "Av. Plutarco Elías Calles 800", "lat": 19.3970, "lng": -99.0880, "reference": "Oriente"},
+    {"id": "A20", "stratum": "working_class", "alcaldia": "Venustiano Carranza", "colonia": "Jardín Balbuena", "street": "Calz. Ignacio Zaragoza 1200", "lat": 19.4100, "lng": -99.1020, "reference": "Oriente cercano"},
+
+    {"id": "A21", "stratum": "periphery_growth", "alcaldia": "Tláhuac", "colonia": "San Rafael Atlixco", "street": "Av. Tláhuac 4000", "lat": 19.2810, "lng": -99.0070, "reference": "Sur-oriente lejano"},
+    {"id": "A22", "stratum": "periphery_growth", "alcaldia": "Xochimilco", "colonia": "Barrio San Marcos", "street": "Calz. Guadalupe I. Ramírez 150", "lat": 19.2570, "lng": -99.1020, "reference": "Sur lejano"},
+    {"id": "A23", "stratum": "periphery_growth", "alcaldia": "Milpa Alta", "colonia": "San Pablo Oztotepec", "street": "Av. Tenochtitlán 15", "lat": 19.1730, "lng": -99.0490, "reference": "Sur rural"},
+    {"id": "A24", "stratum": "periphery_growth", "alcaldia": "Cuajimalpa", "colonia": "San Mateo Tlaltenango", "street": "Carr. México-Toluca 5500", "lat": 19.3730, "lng": -99.3170, "reference": "Poniente"},
+    {"id": "A25", "stratum": "periphery_growth", "alcaldia": "Magdalena Contreras", "colonia": "San Nicolás Totolapan", "street": "Av. San Jerónimo 650", "lat": 19.3115, "lng": -99.2480, "reference": "Sur-poniente"}
+  ]
+}

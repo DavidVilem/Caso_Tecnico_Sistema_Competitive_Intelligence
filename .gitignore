@@ -1,0 +1,27 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+
+# Data outputs (datos son regenerables)
+data/*.db
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Logs y screenshots
+logs/*.log
+logs/*.jsonl
+screenshots/*.png
+!logs/.gitkeep
+!screenshots/.gitkeep
+
+# Browsers de Playwright
+.cache/
